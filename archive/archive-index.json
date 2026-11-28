@@ -1,19 +1,33 @@
 {
-  "lastSynced": "2026-11-28T01:14:55.808Z",
-  "count": 99,
+  "lastSynced": "2026-11-28T23:27:54.484Z",
+  "count": 101,
   "posts": [
+    {
+      "logNo": 224495209488,
+      "title": "AI 브리핑 40 MCP가 AI의 손이라면, A2UI는 AI의 화면이다",
+      "category": "CleanRoom AI",
+      "sympathy": 1,
+      "date": "2026-11-28"
+    },
+    {
+      "logNo": 224495195917,
+      "title": "AI 브리핑 39 어제 만든 AI 프롬프트, 6개월 뒤엔 왜 발목을 잡을까",
+      "category": "CleanRoom AI",
+      "sympathy": 1,
+      "date": "2026-11-28"
+    },
     {
       "logNo": 224495112484,
       "title": "AI 브리핑 38 제미나이 Tasks로 네이버 블로그 자동발행, 정말 '완전 자동'일까",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 2,
       "date": "2026-11-28"
     },
     {
       "logNo": 224495049032,
       "title": "AI 브리핑 37. 내 메일과 브라우저를 대신 누르는 AI 비서, 어디까지 믿고 어디서 멈춰야 할까",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 2,
       "date": "2026-11-27"
     },
     {
