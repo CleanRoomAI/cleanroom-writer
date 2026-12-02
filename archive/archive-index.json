@@ -1,19 +1,47 @@
 {
-  "lastSynced": "2026-12-01T08:24:48.724Z",
-  "count": 110,
+  "lastSynced": "2026-12-02T14:57:31.674Z",
+  "count": 114,
   "posts": [
+    {
+      "logNo": 224501567964,
+      "title": "AI 브리핑 51 이제 거의 무엇이든 만들 수 있다. 그런데 무엇을 운영할 것인가",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-02"
+    },
+    {
+      "logNo": 224501172822,
+      "title": "AI 브리핑 50 - 왜 클로드 만든 회사는 차세대 AI 훈련을 6주 멈췄을까?",
+      "category": "CleanRoom AI",
+      "sympathy": 2,
+      "date": "2026-12-02"
+    },
+    {
+      "logNo": 224501166924,
+      "title": "AI 브리핑 49 월 1만 원대 AI 요금제 비교 - 무료에서 넘어갈 가치가 있을까?",
+      "category": "CleanRoom AI",
+      "sympathy": 2,
+      "date": "2026-12-02"
+    },
+    {
+      "logNo": 224501161205,
+      "title": "AI 브리핑 48 대체 'RAG'랑 '파인튜닝'이 뭔가요?",
+      "category": "CleanRoom AI",
+      "sympathy": 1,
+      "date": "2026-12-02"
+    },
     {
       "logNo": 224499504454,
       "title": "AI 브리핑 47 탭 15개 띄워 복붙하던 비교 조사, AI 브라우저 '코멧(Comet)'으로 끝낼 수 있을까?",
       "category": "CleanRoom AI",
-      "sympathy": 1,
+      "sympathy": 4,
       "date": "2026-12-01"
     },
     {
       "logNo": 224499498748,
       "title": "AI 브리핑 46 유료 결제 없이 회의록·유튜브 강의 끝내기",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 4,
       "date": "2026-12-01"
     },
     {
