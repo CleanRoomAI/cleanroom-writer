@@ -1,12 +1,26 @@
 {
-  "lastSynced": "2026-12-02T14:57:31.674Z",
-  "count": 114,
+  "lastSynced": "2026-12-03T19:23:06.572Z",
+  "count": 116,
   "posts": [
+    {
+      "logNo": 224502724860,
+      "title": "AI 실전 25 구글 stitch-skills로 'N.F' 필름 카메라 리디자인하기",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-03"
+    },
+    {
+      "logNo": 224502546587,
+      "title": "AI 브리핑 52 내 메모장·디자인·가계부까지 들어온 오픈소스 AI",
+      "category": "CleanRoom AI",
+      "sympathy": 4,
+      "date": "2026-12-03"
+    },
     {
       "logNo": 224501567964,
       "title": "AI 브리핑 51 이제 거의 무엇이든 만들 수 있다. 그런데 무엇을 운영할 것인가",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 6,
       "date": "2026-12-02"
     },
     {
@@ -123,7 +137,7 @@
     },
     {
       "logNo": 224494586897,
-      "title": "AI 브리핑 36 - 안티그래비티 리모트 모드(Remote Control vs Remote Agents) 해부",
+      "title": "AI 브리핑 36 - 안티그래비티 리모트 모드 해부",
       "category": "CleanRoom AI",
       "sympathy": 3,
       "date": "2026-11-27"
@@ -662,7 +676,7 @@
     },
     {
       "logNo": 224451234580,
-      "title": "「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」",
+      "title": "「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」",
       "category": "GMP in Your Area",
       "sympathy": 11,
       "date": "2026-10-23"
