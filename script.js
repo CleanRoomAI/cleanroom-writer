@@ -22,18 +22,18 @@ const qcArchive = {
   },
   "2": {
     "recId": "REC. 02",
-    "title": "AI 브리핑.13 —\"스킬(Skill)이 업무 매뉴얼이라면, MCP는 무엇인가?\"",
+    "title": "\"스킬(Skill)이 업무 매뉴얼이라면, MCP는 무엇인가?\"",
     "abstract": "[CleanRoom AI] 공감 데이터 11건 입증 기록",
-    "hypothesis": "“AI 브리핑.13 —\"스킬(Skill)이 업무 매뉴얼이라면, MCP는 무엇인가?\"”",
+    "hypothesis": "“\"스킬(Skill)이 업무 매뉴얼이라면, MCP는 무엇인가?\"”",
     "observation": "비개발자도 5분 만에 이해하는 AI 시대의 'USB-C 규격'과 3단 아키텍처 지난 10편의 시리즈를 통해 우리는 AI에게 일하는 절차와 규칙을 가르치는 '스킬(SKILL.md)'을 완벽히 내 것으로 만들었... (현업 19년 QC 렌즈로 관측 및 입증)",
     "link": "https://blog.naver.com/humi09/224470237168",
     "archiveUrl": "archive/224470237168.html"
   },
   "3": {
     "recId": "REC. 03",
-    "title": "「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」",
+    "title": "「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」",
     "abstract": "[GMP in Your Area] 공감 데이터 11건 입증 기록",
-    "hypothesis": "“「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」”",
+    "hypothesis": "“「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」”",
     "observation": "제약 정밀 분주(Reverse Pipetting)와 유체의 과학 마이크로피펫(Micropipette, 마이크로리터 단위의 미량 액체를 정밀하게 옮기는 실험 기구)을 처음 손에 쥐는 신입 연구원들이 시험대 앞... (현업 19년 QC 렌즈로 관측 및 입증)",
     "link": "https://blog.naver.com/humi09/224451234580",
     "archiveUrl": "archive/224451234580.html"

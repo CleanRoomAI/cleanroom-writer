@@ -1,6 +1,6 @@
 {
-  "lastSynced": "2026-12-03T19:23:03.107Z",
-  "totalScanned": 197,
+  "lastSynced": "2026-12-05T00:45:00.510Z",
+  "totalScanned": 198,
   "records": [
     {
       "id": 1,
@@ -19,7 +19,7 @@
       "id": 2,
       "recId": "REC. 02",
       "logNo": 224470237168,
-      "title": "AI 브리핑.13 —\"스킬(Skill)이 업무 매뉴얼이라면, MCP는 무엇인가?\"",
+      "title": "\"스킬(Skill)이 업무 매뉴얼이라면, MCP는 무엇인가?\"",
       "tag": "AUDIT TRAIL / 공감 11",
       "desc": "비개발자도 5분 만에 이해하는 AI 시대의 'USB-C 규격'과 3단 아키텍처 지난 10편의 시리즈를 통해 우리는 AI에게 일하는 절차와 규칙을 가르치는 '스킬(SKILL.md)'을 완벽히 내 것으로 만들었...",
       "category": "CleanRoom AI",
@@ -32,7 +32,7 @@
       "id": 3,
       "recId": "REC. 03",
       "logNo": 224451234580,
-      "title": "「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」",
+      "title": "「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」",
       "tag": "AUDIT TRAIL / 공감 11",
       "desc": "제약 정밀 분주(Reverse Pipetting)와 유체의 과학 마이크로피펫(Micropipette, 마이크로리터 단위의 미량 액체를 정밀하게 옮기는 실험 기구)을 처음 손에 쥐는 신입 연구원들이 시험대 앞...",
       "category": "GMP in Your Area",
