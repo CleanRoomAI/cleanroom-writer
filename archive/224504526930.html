@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC 끄고 폰으로 블로그 쓰기, 안티그래비티 Remote Agents 구축 | CleanRoom Writer Archive</title>
+  <meta name="description" content="퇴근 후 집 PC에서 블로그 원고를 쓰다가도, 낮 시간이나 이동 중에 문득 떠오른 아이디어를 바로 초안으로 옮기고 싶을 때가 있습니다. 이전 글인 [AI 브리핑 36 — 안티그래비티 리모트 모드 해부]에서 ...">
+  <link rel="canonical" href="https://jongheums-byte.github.io/cleanroom-writer/archive/224504526930.html">
+  <link rel="alternate" type="text/plain" title="LLM Context" href="../llms.txt">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jongheums-byte.github.io/cleanroom-writer/archive/224504526930.html">
+  <meta property="og:title" content="PC 끄고 폰으로 블로그 쓰기, 안티그래비티 Remote Agents 구축">
+  <meta property="og:description" content="퇴근 후 집 PC에서 블로그 원고를 쓰다가도, 낮 시간이나 이동 중에 문득 떠오른 아이디어를 바로 초안으로 옮기고 싶을 때가 있습니다. 이전 글인 [AI 브리핑 36 — 안티그래비티 리모트 모드 해부]에서 ...">
+  <meta property="article:published_time" content="2026-12-05">
+  <meta property="article:section" content="CleanRoom AI">
+
+  <!-- Schema.org Structured Data (GEO) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "PC 끄고 폰으로 블로그 쓰기, 안티그래비티 Remote Agents 구축",
+  "description": "퇴근 후 집 PC에서 블로그 원고를 쓰다가도, 낮 시간이나 이동 중에 문득 떠오른 아이디어를 바로 초안으로 옮기고 싶을 때가 있습니다. 이전 글인 [AI 브리핑 36 — 안티그래비티 리모트 모드 해부]에서 ...",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "ko-KR",
+  "articleSection": "CleanRoom AI",
+  "url": "https://jongheums-byte.github.io/cleanroom-writer/archive/224504526930.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jongheums-byte.github.io/cleanroom-writer/archive/224504526930.html"
+  },
+  "isBasedOn": "https://blog.naver.com/humi09/224504526930",
+  "author": {
+    "@type": "Person",
+    "name": "CleanRoom Writer",
+    "url": "https://jongheums-byte.github.io/cleanroom-writer",
+    "jobTitle": "Pharmaceutical & Bio QC Specialist (19 Years Experience)"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CleanRoom Writer",
+    "url": "https://jongheums-byte.github.io/cleanroom-writer"
+  }
+}
+  </script>
+
+  <link rel="icon" type="image/x-icon" href="https://ssl.pstatic.net/static/blog/icon/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="silence-theme">
+  <header class="status-bar">
+    <div class="status-left">
+      <a href="../index.html" class="system-token brand-token" style="text-decoration:none;">CLEANROOM WRITER</a>
+    </div>
+    <div class="status-right">
+      <a href="index.html" class="system-token status-link">← ARCHIVE</a>
+      <a href="https://blog.naver.com/humi09/224504526930" target="_blank" rel="noopener noreferrer" class="system-token status-link">NAVER ORIGINAL ↗</a>
+    </div>
+  </header>
+
+  <main class="archive-article-container">
+    <article class="archive-article" itemscope itemtype="https://schema.org/TechArticle">
+      <header class="article-header">
+        <div class="article-meta-bar">
+          <span class="system-token record-tag">CleanRoom AI</span>
+          <span class="system-token record-id">DATE: 2026-12-05</span>
+          <span class="system-token record-id">SYMPATHY: 0</span>
+        </div>
+        <h1 class="article-title" itemprop="headline">PC 끄고 폰으로 블로그 쓰기, 안티그래비티 Remote Agents 구축</h1>
+        <p class="article-lead" itemprop="description">퇴근 후 집 PC에서 블로그 원고를 쓰다가도, 낮 시간이나 이동 중에 문득 떠오른 아이디어를 바로 초안으로 옮기고 싶을 때가 있습니다. 이전 글인 [AI 브리핑 36 — 안티그래비티 리모트 모드 해부]에서 ...</p>
+      </header>
+
+      <div class="article-body" itemprop="articleBody">
+      <div class="table-wrap"><table><thead><tr><th>CLEANROOM AI · AI 실전 28 &quot;집 PC 끄고 폰으로 블로그 쓰기, 안티그래비티 Remote Agents 구축기&quot; 집 PC를 켜두지 않고도 같은 규칙과 스킬로 원고를 이어 쓰기 위한 비공개 GitHub 연동과 4가지 현장 트러블슈팅 기록</th></tr></thead></table></div>
+      <p>퇴근 후 집 PC에서 블로그 원고를 쓰다가도, 낮 시간이나 이동 중에 문득 떠오른 아이디어를 바로 초안으로 옮기고 싶을 때가 있습니다. 이전 글인 [AI 브리핑 36 — 안티그래비티 리모트 모드 해부]에서 개념을 짚었듯, 구글 안티그래비티(Antigravity)에는 집 PC를 켜둔 채 원격 조작하는 Remote Control 외에, 구글 클라우드 서버에서 에이전트가 직접 돌아가는 Remote Agents 방식이 있습니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>“이론상으로는 클라우드에서 다 된다는데, 막상 내 블로그 규칙과 서식 템플릿을 그대로 옮겨 붙이려니 첫 화면 주소부터 404가 뜨고, 윈도우 Git 인증 오류까지 연달아 부딪혔습니다.”</th></tr></thead></table></div>
+      <p>이 글은 집 PC의 블로그 작업 환경을 비공개 GitHub 저장소(cleanroom-blog) 하나로 묶어, 밖에서는 스마트폰으로 초안·HTML 변환까지 끝내고 집에서는 내려받아 발행만 하는 2원화 파이프라인을 실제로 구축하며 겪은 실측 기록입니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>1. 집 PC와 클라우드가 같은 규칙으로 움직이게 만드는 구조</th></tr></thead></table></div>
+      <p>집 PC에 있던 작업 폴더를 그대로 복사하는 대신, 먼저 작업 방식을 비교해 어디까지를 클라우드에 맡길지 선을 그었습니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>비교 항목</th><th>집 PC 단독 작업</th><th>Remote Control (원격 제어)</th><th>Remote Agents + GitHub (실전 28)</th></tr></thead><tbody><tr><td>집 PC 전원</td><td>항상 켜져 있어야 함</td><td>항상 켜져 있어야 함</td><td>꺼두어도 클라우드에서 실행</td></tr><tr><td>규칙·템플릿 공유</td><td>내 PC 폴더 안에서만 동작</td><td>내 PC 폴더 그대로 사용</td><td>GitHub 비공개 레포로 양쪽 동기화</td></tr><tr><td>실행 환경(OS)</td><td>Windows (집 PC)</td><td>Windows (집 PC)</td><td>구글 클라우드 Linux 샌드박스</td></tr><tr><td>네이버 최종 발행</td><td>직접 붙여넣기·발행</td><td>내 PC 브라우저 대리 조작</td><td>집 PC에서만 직접 발행 (보안 분리)</td></tr></tbody></table></div>
+      <p>여기서 가장 먼저 고쳐야 했던 점은 파일 경로였습니다. 기존 집 PC 규칙 파일(.agents/skills/cleanroom-writer-reviewer/SKILL.md)에는 아래처럼 윈도우 전용 절대경로가 박혀 있었습니다.</p>
+      <p>기존 경로: C:\Users\...\cleanroom-ai-tech\naver_copy_template.html</p>
+      <p>변경 경로: templates/naver_copy_template.html</p>
+      <p>Remote Agents는 구글 클라우드의 Linux 샌드박스에서 열리기 때문에, C:\로 시작하는 경로는 찾지 못합니다. 그래서 저장소 루트를 기준으로 모든 자산을 상대경로로 다시 묶었습니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>공용 비공개 저장소 구조 (CleanRoomAI/cleanroom-blog)</th></tr></thead><tbody><tr><td>• .agents/rules/blog-release-gate.md — 2단계 승인 게이트 &amp; 실시간 RSS 점검 규칙 • .agents/skills/cleanroom-writer-reviewer/SKILL.md — 원고 검수 &amp; V2 HTML 변환 기준 스킬 • templates/naver_copy_template.html — 네이버 블로그 V2 표준 서식 템플릿 • blog-signature/ — 하단 고정 서명 A안 이미지·HTML 에셋 • fonts/PretendardVariable.ttf — 클라우드 썸네일 합성용 한글 폰트 (6.7MB) • blog_drafts/ — 작성된 .md / .html / 썸네일 산출물 • published_posts_index.md &amp; rotation_schedule.md — 기발행 링크 인덱스 &amp; 연재 순회 스케줄</td></tr></tbody></table></div>
+      <p>클린룸 포인트: 2단계 수동 승인 게이트(1단계 .md 초안·자기검토 → 사용자 승인 → 2단계 .html 변환) 구조 자체는 이전 [AI 실전 05]에서 검증한 하네스 설계를 그대로 유지하되, 어느 OS에서 열어도 똑같은 규칙을 읽도록 저장소 내부 구조만 재설계했습니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>2. 직접 구축하며 부딪힌 4가지 현장 함정과 해결 기록 (2026-12-04 실측)</th></tr></thead></table></div>
+      <p>문서대로만 하면 5분 만에 끝날 줄 알았지만, 실제로 집 PC와 브라우저에서 하나씩 연결해 보니 4곳에서 막혔습니다.</p>
+      <p>① antigravity.google/remote 404 함정 → 실제 주소는 .com</p>
+      <p>정리해 둔 가이드 문서에는 접속 주소가 https://antigravity.google/remote로 적혀 있었는데, 실제로 열어보니 &#39;404 궤도에서 페이지를 찾을 수 없습니다&#39; 화면이 떴습니다. 당황하지 않고 상단 오른쪽의 &#39;웹 앱&#39; 버튼을 눌러 들어가 보니 실제 Remote Agents 주소는 https://antigravity.google.com/remote(.google이 아니라 .google.com)였습니다.</p>
+      <p>② Windows Git schannel TLS 오류와 폰트 다운로드 우회</p>
+      <p>집 PC에서 새 저장소(cleanroom-blog)를 만들어 첫 커밋(25개 파일)을 GitHub 비공개 레포로 올릴 때, 두 번 연속 보안 채널 오류가 발생했습니다.</p>
+      <p>PretendardVariable.ttf 폰트 다운로드: curl.exe 실행 시 schannel: SEC_E_UNTRUSTED_ROOT 오류로 실패 → PowerShell Invoke-WebRequest로 내려받아 6,739,336 bytes 정상 확보.</p>
+      <p>git push 실패: schannel: the revocation status is unknown 오류로 푸시 중단 → 해당 저장소 로컬 설정을 git config --local http.sslBackend openssl로 전환한 뒤 git push -u origin main 및 git pull(Already up to date.) 정상 통과 확인.</p>
+      <p>윈도우 환경에서 가정·사내 네트워크 인증서 해지 목록 확인(schannel) 때문에 Git 푸시가 막히는 분이라면, 전역 설정을 건드리지 않고 해당 프로젝트 폴더에만 --local로 openssl 백엔드를 지정하는 방법이 깔끔합니다.</p>
+      <p>③ &#39;파일 미리보기&#39;를 &#39;워크스페이스 열기&#39;로 착각하기 쉬운 UI</p>
+      <p>Antigravity 데스크톱 앱에서 작업을 이어갈 때, Agent Manager 화면 오른쪽에 .gitignore 같은 파일 하나가 미리보기로 떠 있다고 해서 폴더 전체가 열린 것이 아닙니다. 상단 &#39;Open IDE&#39; 버튼을 눌러 편집기 창으로 넘어간 뒤, &#39;파일(F) → 폴더 열기&#39;로 cleanroom-blog 루트를 열어야 비로소 왼쪽 탐색기에 .agents, blog_drafts, rotation_schedule.md가 전부 잡히고 제목표시줄이 cleanroom-blog - Antigravity IDE로 바뀝니다.</p>
+      <p>④ 웹 앱에서 비공개 GitHub 레포 연결 확인</p>
+      <p>https://antigravity.google.com/remote에 Google AI Pro 이상 개인 계정으로 로그인한 뒤, Create Project → + Add Resource → Add GitHub resources에서 CleanRoomAI/cleanroom-blog를 선택하고 Add (1) → Next를 누르자, 클라우드 세션 입력창에 구름 아이콘과 함께 CleanRoomAI/cleanroom-blog가 정상 마운트되었습니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>실측 범위 안내 (솔직한 경계선)</th></tr></thead><tbody><tr><td>이번 세팅에서는 집 PC에서 비공개 레포를 생성해 GitHub에 올리고(push·pull 검증), Remote Agents 웹 앱 프로젝트에 해당 레포를 마운트해 세션 화면이 열리는 것까지 직접 확인했습니다. 클라우드 샌드박스에서 실제 원고를 생성해 git push 한 뒤 집 PC에서 git pull로 받아오는 첫 왕복 사이클은 다음 실전 발행 때 추가로 실측할 예정입니다.</td></tr></tbody></table></div>
+      <div class="table-wrap"><table><thead><tr><th>3. 보안 경계선과 평일·주말 혼용 운영 루틴</th></tr></thead></table></div>
+      <p>구축을 마친 뒤 가장 궁금했던 점은 두 가지였습니다. &quot;클라우드에서 네이버까지 바로 발행하면 안 될까?&quot;와 &quot;주말에 집 PC에서 따로 글을 쓰면 월요일 Remote Agent와 내용이 꼬이지 않을까?&quot;입니다.</p>
+      <p>1) 네이버 로그인·발행은 집 PC에만 남긴 이유</p>
+      <p>[AI 브리핑 38 — 제미나이 Tasks 자동발행 검증]에서 다뤘듯, 낯선 클라우드 서버 IP로 네이버에 로그인해 자동 발행하는 방식은 보안 잠금 위험이 큽니다. 따라서 원격에서는 .md 초안 작성 → 승인 후 .html 변환 → git push까지만 맡기고, 최종 복붙·발행은 집 PC에서만 수행하도록 경계를 나눴습니다.</p>
+      <p>2) 집 PC와 Remote Agent를 섞어 써도 안 꼬이는 이유</p>
+      <p>규칙 파일(blog-release-gate.md) 최상단에 &quot;새 글 기획 전 https://rss.blog.naver.com/humi09.xml 실시간 조회&quot;를 의무화해 두었기 때문에, 주말에 집 PC에서 글을 발행해도 다음 평일 Remote Agent가 RSS를 보고 최신 편수를 자동 인식합니다. 여기에 아래 두 줄 동기화 습관만 지키면 아직 발행 전인 초안까지 완벽히 이어집니다.</p>
+      <p>어떤 기기에서든 작업을 끝낼 때: &quot;지금 작업한 내용 커밋하고 git push 해줘&quot;</p>
+      <p>다른 기기에서 작업을 시작할 때: &quot;먼저 git pull 해서 최신 상태로 맞춰줘&quot;</p>
+      <div class="table-wrap"><table><thead><tr><th>독자 참고용 프롬프트 ① — Remote Agent 첫 연결 점검 (복사용)</th></tr></thead><tbody><tr><td>.agents/rules/blog-release-gate.md 규칙과 rotation_schedule.md를 읽고, 현재까지 완료된 회차와 다음 예정 회차가 무엇인지 요약해 줘.</td></tr></tbody></table></div>
+      <div class="table-wrap"><table><thead><tr><th>독자 참고용 프롬프트 ② — 외출 중 원고 작성 &amp; 저장 요청 (복사용)</th></tr></thead><tbody><tr><td>먼저 git pull과 블로그 RSS를 확인해서 중복이 없는지 체크한 뒤, 오늘 주제 후보 3가지를 제안해 줘. 내가 주제를 고르면 Stage 1 마크다운 초안부터 작성하고, 승인하면 Stage 2 HTML 변환 후 rotation_schedule.md를 업데이트해서 git push 해 줘.</td></tr></tbody></table></div>
+      <div class="table-wrap"><table><thead><tr><th>자주 묻는 질문 (FAQ)</th></tr></thead></table></div>
+      <p>Q1. 무료 계정이나 Google AI Plus에서도 쓸 수 있나요? Pro 요금제 한도는 어느 정도인가요?</p>
+      <p>아니요. Remote Agents는 구글 관리 클라우드 샌드박스에서 실행되므로, 개인 Google 계정에 Google AI Pro(월 $19.99) 또는 Google AI Ultra(월 $99.99 / $199.99) 구독이 있어야 사용할 수 있습니다.</p>
+      <p>(무료 티어·Google AI Plus·기업용 Workspace 일반 계정에서는 미지원)</p>
+      <p>Pro 요금제 한도는 두 가지 트랙으로 나뉩니다.</p>
+      <p>① 모델 작업량 한도(Model Quota): &quot;하루 N회&quot;처럼 고정 횟수로 세지 않고 에이전트가 실제로 수행한 작업량(추론·파일 탐색·명령 실행)을 기준으로 차감됩니다. Pro는 5시간마다 한도가 갱신(롤링 리프레시)되는 구조 위에 주간 상한(Weekly cap)이 함께 적용되며(Ultra는 Pro 대비 5배~20배 수준), 남은 한도와 갱신 시각은 /usage 명령어로 확인할 수 있고 소진 시 AI 크레딧 초과 사용 여부도 설정할 수 있습니다.</p>
+      <p>② 클라우드 샌드박스 실행·업로드 한도: 모델 사용량과 별개로 일일 클라우드 환경 실행 시간 한도(매일 태평양 표준시 자정 초기화)가 관리됩니다. 또한 GitHub 연동 외에 로컬 파일을 직접 올릴 때는 파일당 최대 8 MiB / 프로젝트당 50개·100 MiB / 계정 전체 2 GiB 제한이 적용됩니다.</p>
+      <p>블로그 원고 작성이나 HTML 변환처럼 텍스트 중심의 단일 작업은 GitHub 비공개 레포를 연결해 두면 Pro 플랜으로도 충분히 운영할 수 있으며, 불필요한 병렬 에이전트 실행만 피하면 한도 압박이 크지 않습니다.</p>
+      <p>Q2. 비공개(Private) GitHub 레포지토리로 만들면 남들이 내 초안을 볼 수 없나요?</p>
+      <p>네. 생성 시 --private 옵션을 지정한 비공개 저장소는 본인(및 권한을 허용한 GitHub OAuth 연동 세션)만 접근할 수 있어, 아직 발행하지 않은 초안이나 블로그 내부 운영 규칙이 외부에 공개되지 않습니다.</p>
+      <p>Q3. 집 PC를 켜두고 쓰는 Remote Control과는 언제 구분해서 쓰면 좋을까요?</p>
+      <p>로컬 PC에만 있는 대용량 영상·문서나 로컬 전용 프로그램을 직접 만져야 할 때는 집 PC를 켜두고 Remote Control을 쓰는 편이 맞고, 오늘처럼 텍스트·HTML·규칙 파일 위주의 블로그 원고 작업은 cleanroom-blog 레포만 연결해 Remote Agents로 돌리면 집 PC 전원을 완전히 꺼둘 수 있어 훨씬 쾌적합니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>마치며</th></tr></thead></table></div>
+      <p>집 PC 한 곳에만 묶여 있던 블로그 규칙과 템플릿을 비공개 GitHub 저장소 하나로 옮겨두니, 이제 집 PC에서는 git pull 한 번, 밖에서는 스마트폰 브라우저 한 창으로 동일한 기준의 작업을 이어갈 수 있게 되었습니다. 거창한 자동 발행 봇을 만들기보다, 클라우드와 내 PC가 안전하게 역할을 나누고 같은 체크리스트를 바라보게 만드는 작은 배관 공사가 실무에서는 훨씬 오래 살아남는다는 점을 다시 확인한 밤이었습니다.</p>
+      <div class="table-wrap"><table><thead><tr><th>AI 실전 28 · TAKEAWAY 원격 AI 작업 환경의 핵심은 화려한 완전 자동화가 아니라, 어느 기기에서 열어도 같은 규칙으로 움직이는 저장소 구조와 안전한 보안 경계입니다. • 윈도우 절대경로를 저장소 기준 상대경로(templates/, .agents/)로 바꾸면 집 PC(Windows)와 Remote Agents(Linux)가 완벽히 같은 규칙을 공유합니다. • 실전 구축 시 antigravity.google.com/remote 접속 경로(404 우회), Git openssl 백엔드 설정, IDE 폴더 열기 구분만 짚고 넘어가면 막힘없이 연동됩니다. • 어디서든 끝날 때 git push, 시작할 때 git pull + 최종 네이버 발행은 집 PC 전담 원칙으로 계정 보안과 작업 연속성을 동시에 지킬 수 있습니다.</th></tr></thead></table></div>
+      <div class="table-wrap"><table><thead><tr><th>참고 자료</th></tr></thead></table></div>
+      <p>이전 개념 편: 안티그래비티 리모트 모드(Remote Control vs Remote Agents) 해부 (AI 브리핑 36)</p>
+      <p>자동발행 보안 경계: 제미나이 Tasks로 네이버 블로그 자동발행, 정말 &#39;완전 자동&#39;일까 (AI 브리핑 38)</p>
+      <p>공식 요금 및 플랜 안내: Google Antigravity Pricing</p>
+      <p>실제 환경 구성 저장소: CleanRoomAI/cleanroom-blog (Private Repository, 2026-12-04 구축)</p>
+      <p>#안티그래비티 #RemoteAgents #구글AI #블로그자동화 #GitHub연동 #원격작업 #클린룸AI #AI실전 #바이브코딩</p>
+      </div>
+
+      <footer class="article-footer">
+        <div class="article-source-box">
+          <span class="system-token">SOURCE VERIFICATION / AUDIT TRAIL</span>
+          <p>이 문서는 네이버 블로그 <strong>CleanRoom Writer</strong>의 원문을 AI 검색(GEO) 및 정적 웹 아카이브용으로 규격화한 미러링 문서입니다.</p>
+          <div class="article-footer-actions">
+            <a href="https://blog.naver.com/humi09/224504526930" target="_blank" rel="noopener noreferrer" class="cta-primary">
+              <span>네이버 블로그 원문 보기</span>
+              <span class="cta-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="index.html" class="cta-secondary">
+              <span>전체 아카이브 목록</span>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="silence-footer">
+    <div class="footer-inner">
+      <span class="system-token footer-tag">AIR PURITY 99.9% • GEO ARCHIVE MIRROR</span>
+      <span class="system-token footer-copy">© 2026 CLEANROOM WRITER. ALL RIGHTS RESERVED.</span>
+    </div>
+  </footer>
+</body>
+</html>
