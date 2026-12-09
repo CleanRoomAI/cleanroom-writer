@@ -1,12 +1,26 @@
 {
-  "lastSynced": "2026-12-08T06:00:23.168Z",
-  "count": 126,
+  "lastSynced": "2026-12-09T03:26:49.230Z",
+  "count": 128,
   "posts": [
+    {
+      "logNo": 224509002345,
+      "title": "대체 '토큰'과 '컨텍스트 윈도우'가 뭔가요?",
+      "category": "CleanRoom AI",
+      "sympathy": 2,
+      "date": "2026-12-08"
+    },
+    {
+      "logNo": 224507613494,
+      "title": "영수증·PDF·HWP 표, 무료 AI로 엑셀 정리하는 3단계 루틴",
+      "category": "CleanRoom AI",
+      "sympathy": 2,
+      "date": "2026-12-08"
+    },
     {
       "logNo": 224507608171,
       "title": "무료 AI PPT 만들기, 노트북LM·감마 3단계 실전 루틴",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-08"
     },
     {
@@ -690,7 +704,7 @@
     },
     {
       "logNo": 224460106689,
-      "title": "AI 실전 02. 마우스 드래그 대신 코드로 웹을 짓다 — AI와 함께 ��식 아카이브(Netlify) 구축하기",
+      "title": "AI 실전 02. 마우스 드래그 대신 코드로 웹을 짓다 — AI와 함께 공식 아카이브(Netlify) 구축하기",
       "category": "CleanRoom AI",
       "sympathy": 9,
       "date": "2026-10-31"
