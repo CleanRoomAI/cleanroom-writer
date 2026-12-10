@@ -1,47 +1,75 @@
 {
-  "lastSynced": "2026-12-09T03:26:49.230Z",
-  "count": 128,
+  "lastSynced": "2026-12-10T07:26:20.931Z",
+  "count": 132,
   "posts": [
+    {
+      "logNo": 224510330727,
+      "title": "AI 티 나는 웹페이지 탈출, DESIGN.md로 디자인 고정하는 법",
+      "category": "CleanRoom AI",
+      "sympathy": 4,
+      "date": "2026-12-10"
+    },
+    {
+      "logNo": 224510315074,
+      "title": "깃허브 트렌딩 TOP 10, 비개발자용 디자인·안전 비서·로컬 AI 3선",
+      "category": "CleanRoom AI",
+      "sympathy": 4,
+      "date": "2026-12-09"
+    },
+    {
+      "logNo": 224509034547,
+      "title": "AI 비서 '피클(Pickle)' 차단 논란, 팩트체크와 안전 사용 경계",
+      "category": "CleanRoom AI",
+      "sympathy": 2,
+      "date": "2026-12-09"
+    },
+    {
+      "logNo": 224509009086,
+      "title": "월 29,000원 AI 유료 구독 비교",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-09"
+    },
     {
       "logNo": 224509002345,
       "title": "대체 '토큰'과 '컨텍스트 윈도우'가 뭔가요?",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-08"
     },
     {
       "logNo": 224507613494,
       "title": "영수증·PDF·HWP 표, 무료 AI로 엑셀 정리하는 3단계 루틴",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-08"
     },
     {
       "logNo": 224507608171,
       "title": "무료 AI PPT 만들기, 노트북LM·감마 3단계 실전 루틴",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 4,
       "date": "2026-12-08"
     },
     {
       "logNo": 224507648282,
       "title": "물처럼 맑고 투명한데 왜 불합격일까?",
       "category": "LabTalk",
-      "sympathy": 1,
+      "sympathy": 2,
       "date": "2026-12-08"
     },
     {
       "logNo": 224507600410,
       "title": "연말정산 미리보기 AI 활용, 개인정보 안 올리고 절세 점검",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-07"
     },
     {
       "logNo": 224506253933,
       "title": "OpenAI·Anthropic 암호화 공동 성명, 과장과 사실 분리하기",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-07"
     },
     {
@@ -270,7 +298,7 @@
     },
     {
       "logNo": 224491576562,
-      "title": "AI 브리핑.32 - \"수율이 높다고 합격은 아니다\"",
+      "title": "AI 브리핑.32 - \"수율이 높다고 합격�� 아니다\"",
       "category": "CleanRoom AI",
       "sympathy": 3,
       "date": "2026-11-25"
@@ -557,7 +585,7 @@
     },
     {
       "logNo": 224471792648,
-      "title": "AI 브리핑.14 (실전 가이드) —\"무엇을 지시해야 할지 막막할 때\"",
+      "title": "AI 브리핑.14 (실전 가이드) —\"무엇�� 지시��야 할지 막막할 때\"",
       "category": "CleanRoom AI",
       "sympathy": 8,
       "date": "2026-11-10"
