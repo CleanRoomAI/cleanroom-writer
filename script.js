@@ -16,7 +16,7 @@ const qcArchive = {
     "title": "AI 브리핑.특별기고\"데이터센터 안에 천재 100만 명이 살아도, 실험실의 시계는 건너뛸 수 없다\"",
     "abstract": "[CleanRoom AI] 공감 데이터 11건 입증 기록",
     "hypothesis": "“AI 브리핑.특별기고\"데이터센터 안에 천재 100만 명이 살아도, 실험실의 시계는 건너뛸 수 없다\"”",
-    "observation": "앤트로픽 CEO 다리오 아모데이의 〈Machines of Loving Grace〉를 품질과 검증(QC/QA)의 눈으로 읽다 직전 13편(MCP 개념과 아키텍처 해부)을 통해, 우리는 AI에게 업무 매뉴얼(S... (현업 19년 QC 렌즈로 관측 및 입증)",
+    "observation": "앤트로픽 CEO 다리오 아모데이의 〈Machines of Loving Grace〉를 품질과 검��(QC/QA)의 눈으로 읽다 직전 13편(MCP 개념과 아키텍처 해부)을 통해, 우리는 AI에게 업무 매뉴얼(... (현업 19년 QC 렌즈로 관측 및 입증)",
     "link": "https://blog.naver.com/humi09/224470309237",
     "archiveUrl": "archive/224470309237.html"
   },
