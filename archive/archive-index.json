@@ -1,19 +1,26 @@
 {
-  "lastSynced": "2026-12-11T08:59:38.389Z",
-  "count": 136,
+  "lastSynced": "2026-12-12T09:15:41.555Z",
+  "count": 137,
   "posts": [
+    {
+      "logNo": 224512942512,
+      "title": "AI 비서 무한경쟁 시대, 남들이 쓴다고 나도 꼭 써야 할까?",
+      "category": "CleanRoom AI",
+      "sympathy": 2,
+      "date": "2026-12-11"
+    },
     {
       "logNo": 224511577822,
       "title": "글항아리 'AI 번역 은폐' 논란, AI 활용은 어디까지 밝혀야 할까?",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 1,
       "date": "2026-12-11"
     },
     {
       "logNo": 224511562319,
       "title": "가족 보드게임 점수판·턴 타이머, 광고 없이 HTML 한 장으로 만들기",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-11"
     },
     {
@@ -55,7 +62,7 @@
       "logNo": 224509009086,
       "title": "월 29,000원 AI 유료 구독 비교",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 4,
       "date": "2026-12-09"
     },
     {
@@ -879,7 +886,7 @@
     },
     {
       "logNo": 224437295336,
-      "title": "「각자 100점인데 왜 프로젝트는 무너졌을���」",
+      "title": "「각자 100점인데 왜 프로젝트는 무너졌을까」",
       "category": "GMP in Your Area",
       "sympathy": 7,
       "date": "2026-10-10"
