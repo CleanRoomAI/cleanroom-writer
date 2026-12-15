@@ -1,75 +1,110 @@
 {
-  "lastSynced": "2026-12-14T07:29:30.717Z",
-  "count": 139,
+  "lastSynced": "2026-12-15T13:46:07.793Z",
+  "count": 144,
   "posts": [
+    {
+      "logNo": 224516230189,
+      "title": "AI가 놓치는 조항 막는 3단계 실전 루틴",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-15"
+    },
+    {
+      "logNo": 224516222302,
+      "title": "AI가 바꾼 내 코드 지도로 검수하기",
+      "category": "CleanRoom AI",
+      "sympathy": 4,
+      "date": "2026-12-15"
+    },
+    {
+      "logNo": 224516260333,
+      "title": "흰 가루의 지문을 찍는 적외선: FTIR 적외부스펙트럼 확인시험",
+      "category": "LabTalk",
+      "sympathy": 3,
+      "date": "2026-12-15"
+    },
+    {
+      "logNo": 224516213325,
+      "title": "깃허브 코드 그림으로 해부하기",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-14"
+    },
+    {
+      "logNo": 224514430220,
+      "title": "제미나이 노트북 '만화(Comic)' 출시, 나노바나나3 실무 쓸모는?",
+      "category": "CleanRoom AI",
+      "sympathy": 5,
+      "date": "2026-12-14"
+    },
     {
       "logNo": 224514378389,
       "title": "클로드 익스플로어(Explore) 출시, 사내 앱 공유와 복제 함정",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 5,
       "date": "2026-12-14"
     },
     {
       "logNo": 224514373957,
       "title": "GPT-6.3 아스트라 출시, 사용량 3배·영상 분석의 숨은 조건",
       "category": "CleanRoom AI",
-      "sympathy": 1,
+      "sympathy": 3,
       "date": "2026-12-13"
     },
     {
       "logNo": 224512942512,
       "title": "AI 비서 무한경쟁 시대, 남들이 쓴다고 나도 꼭 써야 할까?",
       "category": "CleanRoom AI",
-      "sympathy": 5,
+      "sympathy": 6,
       "date": "2026-12-11"
     },
     {
       "logNo": 224511577822,
       "title": "글항아리 'AI 번역 은폐' 논란, AI 활용은 어디까지 밝혀야 할까?",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-11"
     },
     {
       "logNo": 224511562319,
       "title": "가족 보드게임 점수판·턴 타이머, 광고 없이 HTML 한 장으로 만들기",
       "category": "CleanRoom AI",
-      "sympathy": 4,
+      "sympathy": 5,
       "date": "2026-12-11"
     },
     {
       "logNo": 224511554690,
       "title": "2026 연말 결산·2027 새해 빙고 카드 앱, HTML 한 장으로 만들기",
       "category": "CleanRoom AI",
-      "sympathy": 5,
+      "sympathy": 6,
       "date": "2026-12-10"
     },
     {
       "logNo": 224510340303,
       "title": "12월 14일 선공개 '모두의 AI', 에이닷올·톡톡박사·이음큐브 비교",
       "category": "CleanRoom AI",
-      "sympathy": 4,
+      "sympathy": 5,
       "date": "2026-12-10"
     },
     {
       "logNo": 224510330727,
       "title": "AI 티 나는 웹페이지 탈출, DESIGN.md로 디자인 고정하는 법",
       "category": "CleanRoom AI",
-      "sympathy": 6,
+      "sympathy": 7,
       "date": "2026-12-10"
     },
     {
       "logNo": 224510315074,
       "title": "깃허브 트렌딩 TOP 10, 비개발자용 디자인·안전 비서·로컬 AI 3선",
       "category": "CleanRoom AI",
-      "sympathy": 6,
+      "sympathy": 7,
       "date": "2026-12-09"
     },
     {
       "logNo": 224509034547,
       "title": "AI 비서 '피클(Pickle)' 차단 논란, 팩트체크와 안전 사용 경계",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 4,
       "date": "2026-12-09"
     },
     {
@@ -669,7 +704,7 @@
     },
     {
       "logNo": 224469312731,
-      "title": "AI 실전 04. \"좀 더 깔끔하게 해줘\"라는 말 대신 도면을 건네다.",
+      "title": "AI ���전 04. \"좀 더 깔끔하게 해줘\"라는 말 대신 도면을 건네다.",
       "category": "CleanRoom AI",
       "sympathy": 9,
       "date": "2026-11-08"
@@ -760,7 +795,7 @@
     },
     {
       "logNo": 224464799723,
-      "title": "AI 브리핑.03 —질문에 답하는 AI에서,직접 일을 끝내는 AI로: 에이전트(Agent)의 등장",
+      "title": "AI 브리핑.03 —질문��� 답하는 AI에서,직접 일을 끝내는 AI로: 에이전트(Agent)의 등장",
       "category": "CleanRoom AI",
       "sympathy": 6,
       "date": "2026-11-04"
@@ -837,7 +872,7 @@
     },
     {
       "logNo": 224451234580,
-      "title": "「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」",
+      "title": "「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」",
       "category": "GMP in Your Area",
       "sympathy": 11,
       "date": "2026-10-23"
