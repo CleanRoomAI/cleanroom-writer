@@ -1,12 +1,26 @@
 {
-  "lastSynced": "2026-12-15T13:46:07.793Z",
-  "count": 144,
+  "lastSynced": "2026-12-16T08:24:37.389Z",
+  "count": 146,
   "posts": [
+    {
+      "logNo": 224517430462,
+      "title": "AI 비서 3가지 작동 방식",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-16"
+    },
+    {
+      "logNo": 224517425276,
+      "title": "모두의 AI Q&A 팩트체크, '90% 성능' 실체와 이음큐브 첫날 실측",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-15"
+    },
     {
       "logNo": 224516230189,
       "title": "AI가 놓치는 조항 막는 3단계 실전 루틴",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 5,
       "date": "2026-12-15"
     },
     {
@@ -417,7 +431,7 @@
     },
     {
       "logNo": 224489026604,
-      "title": "AI 브리핑.31 제미니 '작업(Tasks)' 탭, 한국 실무에 쓸모있을까",
+      "title": "AI 브리핑.31 제미니 '작업(Tasks)' 탭, 한국 실��에 쓸모있을까",
       "category": "CleanRoom AI",
       "sympathy": 3,
       "date": "2026-11-23"
@@ -704,7 +718,7 @@
     },
     {
       "logNo": 224469312731,
-      "title": "AI ���전 04. \"좀 더 깔끔하게 해줘\"라는 말 대신 도면을 건네다.",
+      "title": "AI 실전 04. \"좀 더 깔끔하게 해줘\"라는 말 대신 도면을 건네다.",
       "category": "CleanRoom AI",
       "sympathy": 9,
       "date": "2026-11-08"
@@ -795,7 +809,7 @@
     },
     {
       "logNo": 224464799723,
-      "title": "AI 브리핑.03 —질문��� 답하는 AI에서,직접 일을 끝내는 AI로: 에이전트(Agent)의 등장",
+      "title": "AI 브리핑.03 —질문에 답하는 AI에서,직접 일을 끝내는 AI로: 에이전트(Agent)의 등장",
       "category": "CleanRoom AI",
       "sympathy": 6,
       "date": "2026-11-04"
@@ -872,7 +886,7 @@
     },
     {
       "logNo": 224451234580,
-      "title": "「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」",
+      "title": "「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」",
       "category": "GMP in Your Area",
       "sympathy": 11,
       "date": "2026-10-23"
