@@ -1,12 +1,26 @@
 {
-  "lastSynced": "2026-12-16T08:24:37.389Z",
-  "count": 146,
+  "lastSynced": "2026-12-16T23:51:30.548Z",
+  "count": 148,
   "posts": [
+    {
+      "logNo": 224519219514,
+      "title": "네이버 AI 비서 '버드(Bird)' 출시, 모두의 AI·피클과 실무 비교",
+      "category": "CleanRoom AI",
+      "sympathy": 0,
+      "date": "2026-12-16"
+    },
+    {
+      "logNo": 224517437782,
+      "title": "오픈AI '스카이다이브' 26배 고속 PC 제어",
+      "category": "CleanRoom AI",
+      "sympathy": 2,
+      "date": "2026-12-16"
+    },
     {
       "logNo": 224517430462,
       "title": "AI 비서 3가지 작동 방식",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 4,
       "date": "2026-12-16"
     },
     {
@@ -431,7 +445,7 @@
     },
     {
       "logNo": 224489026604,
-      "title": "AI 브리핑.31 제미니 '작업(Tasks)' 탭, 한국 실��에 쓸모있을까",
+      "title": "AI 브리핑.31 제미니 '작업(Tasks)' 탭, 한국 실무에 쓸모있을까",
       "category": "CleanRoom AI",
       "sympathy": 3,
       "date": "2026-11-23"
@@ -907,7 +921,7 @@
     },
     {
       "logNo": 224447703406,
-      "title": "「밖으로 새어나가지 않게 중심을 잡는 힘」",
+      "title": "「밖으로 새어나가지 않게 ��심을 ��는 힘」",
       "category": "GMP in Your Area",
       "sympathy": 8,
       "date": "2026-10-20"
@@ -977,7 +991,7 @@
     },
     {
       "logNo": 224426114674,
-      "title": "「진짜 신호를 보기 전에, 아무것도 없는 것을 먼저 본다」",
+      "title": "「진짜 신호를 ��기 전에, 아무것도 없는 것을 먼저 본다」",
       "category": "GMP in Your Area",
       "sympathy": 9,
       "date": "2026-09-29"
