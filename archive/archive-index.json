@@ -1,19 +1,26 @@
 {
-  "lastSynced": "2026-12-16T23:51:30.548Z",
-  "count": 148,
+  "lastSynced": "2026-12-17T21:53:24.357Z",
+  "count": 149,
   "posts": [
+    {
+      "logNo": 224519230188,
+      "title": "깃허브 트렌딩 TOP 10: Orca·Context-Mode 무료 로컬 AI 비교",
+      "category": "CleanRoom AI",
+      "sympathy": 3,
+      "date": "2026-12-17"
+    },
     {
       "logNo": 224519219514,
       "title": "네이버 AI 비서 '버드(Bird)' 출시, 모두의 AI·피클과 실무 비교",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 3,
       "date": "2026-12-16"
     },
     {
       "logNo": 224517437782,
       "title": "오픈AI '스카이다이브' 26배 고속 PC 제어",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-16"
     },
     {
@@ -27,7 +34,7 @@
       "logNo": 224517425276,
       "title": "모두의 AI Q&A 팩트체크, '90% 성능' 실체와 이음큐브 첫날 실측",
       "category": "CleanRoom AI",
-      "sympathy": 3,
+      "sympathy": 4,
       "date": "2026-12-15"
     },
     {
@@ -62,7 +69,7 @@
       "logNo": 224514430220,
       "title": "제미나이 노트북 '만화(Comic)' 출시, 나노바나나3 실무 쓸모는?",
       "category": "CleanRoom AI",
-      "sympathy": 5,
+      "sympathy": 6,
       "date": "2026-12-14"
     },
     {
@@ -879,7 +886,7 @@
     },
     {
       "logNo": 224454329032,
-      "title": "「같은 그물을 두 번 치는 것은 방어가 아니다」",
+      "title": "「같은 그물을 두 번 치는 것은 방��가 아니다」",
       "category": "GMP in Your Area",
       "sympathy": 8,
       "date": "2026-10-26"
@@ -921,7 +928,7 @@
     },
     {
       "logNo": 224447703406,
-      "title": "「밖으로 새어나가지 않게 ��심을 ��는 힘」",
+      "title": "「밖으로 새어나가지 않게 중심을 잡는 힘」",
       "category": "GMP in Your Area",
       "sympathy": 8,
       "date": "2026-10-20"
@@ -991,7 +998,7 @@
     },
     {
       "logNo": 224426114674,
-      "title": "「진짜 신호를 ��기 전에, 아무것도 없는 것을 먼저 본다」",
+      "title": "「진짜 신호를 보기 전에, 아무것도 없는 것을 먼저 본다」",
       "category": "GMP in Your Area",
       "sympathy": 9,
       "date": "2026-09-29"
