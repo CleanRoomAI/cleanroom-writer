@@ -1,19 +1,33 @@
 {
-  "lastSynced": "2026-12-22T22:50:24.272Z",
-  "count": 159,
+  "lastSynced": "2026-12-23T22:40:57.611Z",
+  "count": 161,
   "posts": [
+    {
+      "logNo": 224528438546,
+      "title": "클로드 오퍼스·소네트 5.6 출시 비교",
+      "category": "CleanRoom AI",
+      "sympathy": 0,
+      "date": "2026-12-23"
+    },
+    {
+      "logNo": 224526924237,
+      "title": "연말 술자리 폭탄 돌리기 게임 만들기",
+      "category": "CleanRoom AI",
+      "sympathy": 1,
+      "date": "2026-12-23"
+    },
     {
       "logNo": 224526894212,
       "title": "챗GPT·클로드·제미나이 '프로젝트·메모리' 비교",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 2,
       "date": "2026-12-22"
     },
     {
       "logNo": 224523853715,
       "title": "챗GPT·제미나이·파파고 무료 실전 3단계",
       "category": "CleanRoom AI",
-      "sympathy": 1,
+      "sympathy": 3,
       "date": "2026-12-22"
     },
     {
@@ -27,49 +41,49 @@
       "logNo": 224523847238,
       "title": "클로드 디자인(Claude Design) 무료 실전",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 4,
       "date": "2026-12-21"
     },
     {
       "logNo": 224523840306,
       "title": "챗GPT 보이스 실시간 카메라·화면공유 'Live 1.2' 출시",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-21"
     },
     {
       "logNo": 224523835541,
       "title": "제미나이 헬륨 출시, 하이드로젠·네온 비교",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 1,
       "date": "2026-12-20"
     },
     {
       "logNo": 224522254707,
       "title": "챗GPT·클로드·제미나이 무료 플랜 비교",
       "category": "CleanRoom AI",
-      "sympathy": 1,
+      "sympathy": 2,
       "date": "2026-12-20"
     },
     {
       "logNo": 224522247567,
       "title": "캔바·미리캔버스 없이 연말 포토 카드 만들기",
       "category": "CleanRoom AI",
-      "sympathy": 1,
+      "sympathy": 2,
       "date": "2026-12-19"
     },
     {
       "logNo": 224520683875,
       "title": "연말 마니또·비밀 산타 추첨기, 무료 앱(DrawNames) 비교",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 1,
       "date": "2026-12-18"
     },
     {
       "logNo": 224520671000,
       "title": "AI 생산성은 올랐는데 왜 월급은 멈췄을까",
       "category": "CleanRoom AI",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-17"
     },
     {
@@ -886,7 +900,7 @@
     },
     {
       "logNo": 224465798299,
-      "title": "AI 브리핑.05 —AI가 '기억'하고 '자기검토'하기 시작했다",
+      "title": "AI 브���핑.05 —AI가 '기억'하고 '자기검토'하기 시작했다",
       "category": "CleanRoom AI",
       "sympathy": 5,
       "date": "2026-11-05"
