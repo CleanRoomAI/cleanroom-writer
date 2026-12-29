@@ -31,9 +31,9 @@ const qcArchive = {
   },
   "3": {
     "recId": "REC. 03",
-    "title": "「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」",
+    "title": "「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」",
     "abstract": "[GMP in Your Area] 공감 데이터 11건 입증 기록",
-    "hypothesis": "“「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」”",
+    "hypothesis": "“「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」”",
     "observation": "제약 정밀 분주(Reverse Pipetting)와 유체의 과학 마이크로피펫(Micropipette, 마이크로리터 단위의 미량 액체를 정밀하게 옮기는 실험 기구)을 처음 손에 쥐는 신입 연구원들이 시험대 앞... (현업 19년 QC 렌즈로 관측 및 입증)",
     "link": "https://blog.naver.com/humi09/224451234580",
     "archiveUrl": "archive/224451234580.html"
