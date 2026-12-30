@@ -1,26 +1,40 @@
 {
-  "lastSynced": "2026-12-29T23:15:01.516Z",
-  "count": 171,
+  "lastSynced": "2026-12-30T23:47:44.280Z",
+  "count": 173,
   "posts": [
+    {
+      "logNo": 224537091568,
+      "title": "깃허브 트렌딩 TOP 10: 'UI UX Pro Max'·뉴스 'Horizon' 비교",
+      "category": "CleanRoom AI",
+      "sympathy": 0,
+      "date": "2026-12-30"
+    },
+    {
+      "logNo": 224535692736,
+      "title": "대체 'SynthID·C2PA'가 뭔가요?",
+      "category": "CleanRoom AI",
+      "sympathy": 1,
+      "date": "2026-12-30"
+    },
     {
       "logNo": 224535685354,
       "title": "챗GPT 6.3·클로드 5.6·제미나이 헬륨 비교",
       "category": "CleanRoom AI",
-      "sympathy": 0,
+      "sympathy": 2,
       "date": "2026-12-29"
     },
     {
       "logNo": 224534602123,
       "title": "2027 정미년 새해 카드 만들기 비교",
       "category": "CleanRoom AI",
-      "sympathy": 1,
+      "sympathy": 4,
       "date": "2026-12-29"
     },
     {
       "logNo": 224534608054,
       "title": "보이지 않는 자외선으로 투명 용액 농도 재기: UV-Vis 분광광도법",
       "category": "LabTalk",
-      "sympathy": 2,
+      "sympathy": 3,
       "date": "2026-12-29"
     },
     {
@@ -144,7 +158,7 @@
     },
     {
       "logNo": 224520683875,
-      "title": "연말 마니또·비밀 ��타 추��기, 무료 앱(DrawNames) 비교",
+      "title": "연말 마니또·비밀 산타 추첨기, 무료 앱(DrawNames) 비교",
       "category": "CleanRoom AI",
       "sympathy": 1,
       "date": "2026-12-18"
@@ -305,7 +319,7 @@
     },
     {
       "logNo": 224509002345,
-      "title": "대체 '토큰'과 '컨텍스트 윈도우'가 뭔가요?",
+      "title": "대체 '���큰'과 '컨텍스트 윈도우'가 뭔가요?",
       "category": "CleanRoom AI",
       "sympathy": 3,
       "date": "2026-12-08"
@@ -676,7 +690,7 @@
     },
     {
       "logNo": 224482473095,
-      "title": "AI 실전 14. 아이와 손그림 보드게임 6개를 웹으로 만들며 배운 'AI 대화법'",
+      "title": "AI 실전 14. 아이와 손그림 보드게임 6개를 웹으로 만들��� 배운 'AI 대화법'",
       "category": "CleanRoom AI",
       "sympathy": 3,
       "date": "2026-11-18"
@@ -893,7 +907,7 @@
     },
     {
       "logNo": 224469312731,
-      "title": "AI ���전 04. \"좀 더 깔끔하게 해줘\"라는 말 대신 도면을 건네다.",
+      "title": "AI 실전 04. \"좀 더 깔끔하게 해줘\"라는 말 대신 도면을 건네다.",
       "category": "CleanRoom AI",
       "sympathy": 9,
       "date": "2026-11-08"
@@ -984,7 +998,7 @@
     },
     {
       "logNo": 224464799723,
-      "title": "AI 브리핑.03 —질문에 ���하는 AI에서,직접 일을 끝내는 AI로: 에이전트(Agent)의 등장",
+      "title": "AI 브리핑.03 —질문에 답하는 AI에서,직접 일을 끝내는 AI로: 에이전트(Agent)의 등장",
       "category": "CleanRoom AI",
       "sympathy": 6,
       "date": "2026-11-04"
@@ -1061,7 +1075,7 @@
     },
     {
       "logNo": 224451234580,
-      "title": "「까다로운 대상을 다룰 ��는 끝까지 밀어붙이지 않는다」",
+      "title": "「까다로운 대상을 다룰 때는 끝까지 밀어붙이지 않는다」",
       "category": "GMP in Your Area",
       "sympathy": 11,
       "date": "2026-10-23"
